@@ -1,0 +1,25 @@
+<html>
+<head>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f5f5f5; padding: 20px; }
+    .container { background: white; padding: 20px; border-radius: 5px; }
+    .title { color: red; font-size: 20px; }
+    .body { margin-top: 10px; }
+    .footer { margin-top: 20px; font-size: 12px; color: #888; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="title">An Error Occurred in $application</div>
+    <p><strong>Time:</strong> $timestamp</p>
+    <div class="body">
+      <p><strong>Message:</strong> $error_message</p>
+      <p><strong>Details:</strong></p>
+      <pre>$error_details</pre>
+    </div>
+    <div class="footer">
+      This is an automated message from your monitoring system.
+    </div>
+  </div>
+</body>
+</html>
